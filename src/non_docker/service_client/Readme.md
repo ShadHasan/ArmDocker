@@ -237,3 +237,30 @@ Link will be
 ```
 https://10.10.12.9:8999/admin-ui/
 ```
+
+# Config JSON
+```
+{
+	"ui_details": {
+		"pages": ["checkout", "history", "product-listing", "order-details", "order-list", "order-success", "product"],
+		"main_page_name": "main",
+		"common_media_list": []
+	},
+	"pages": {
+		"main": {
+			"render": "ui/index.render",
+			"script": "ui/script.js"
+		}
+	},
+	"COUCHDB_CONFIG": {
+	    "baseUrl": "---",
+	    "dbName": "inventory",
+	    "auth": {
+	        "username": "",
+	        "password": ""
+	    },
+	    "authStr": ""
+	}
+}
+
+```
