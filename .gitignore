@@ -2,3 +2,4 @@
 */*/service_client.service
 src/non_docker/service_client/service_client.service
 *.service
+src/non_docker/service_client/src/ui/config.json

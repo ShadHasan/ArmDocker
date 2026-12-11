@@ -15,9 +15,9 @@ Restart=always
 RestartSec=5
 
 Environment="PYTHONUNBUFFERED=1"
-Environment="SIGNALSERVER="
+Environment="SIGNALSERVER=wss://wss.tinyorb.org:10008"
 Environment="LOGPATH=/var/log/service_client.log"
-Environment="APP_PATH="
+Environment="APP_PATH=/home/ubuntu/service_client"
 
 [Install]
 WantedBy=multi-user.target
